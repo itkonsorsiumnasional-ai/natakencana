@@ -7,13 +7,13 @@ const SITE = {
   name: "Natakencana",
   fullName: "Natakencana Tours & Transport",
   tagline: "Tours & Transport",
-  waNumber: "6281385243263",          // GANTI: format 62..., tanpa tanda + atau 0 di depan
-  waDisplay: "0813-8524-3263",        // GANTI: nomor yang tampil di website
-  email: "info.natakencanaofficial@gmail.com",                           // isi jika ada, kosong = tidak ditampilkan
-  instagram: "natakencana_official",                       // isi username tanpa @, kosong = tidak ditampilkan
-  tiktok: "natakencana_official",                          // isi username tanpa @, kosong = tidak ditampilkan
-  facebook: "nata kencana",
-  website: "www.natakencana.com",                         // contoh: "www.natakencana.com", kosong = tidak ditampilkan
+  waNumber: "62XXXXXXXXXXX",          // GANTI: format 62..., tanpa tanda + atau 0 di depan
+  waDisplay: "08XX-XXXX-XXXX",        // GANTI: nomor yang tampil di website
+  email: "",                           // isi jika ada, kosong = tidak ditampilkan
+  instagram: "",                       // isi username tanpa @, kosong = tidak ditampilkan
+  tiktok: "",                          // isi username tanpa @, kosong = tidak ditampilkan
+  facebook: "",
+  website: "",                         // contoh: "www.natakencana.com", kosong = tidak ditampilkan
   address: "",                         // isi alamat kantor, kosong = tidak ditampilkan
   hours: "Senin sampai Sabtu, 09.00 sampai 17.00",
   pixelId: ""                          // isi ID Meta Pixel milik Natakencana jika ada
@@ -24,6 +24,7 @@ const SITE = {
    ============================================================ */
 (function(){
   if (!SITE.pixelId) return;
+  if (document.documentElement.hasAttribute("data-no-track")) return;  // panel admin tidak dilacak
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
   n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
   n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
@@ -196,12 +197,14 @@ const SCH_STD = {
 };
 
 /* ============================================================
-   DATA PAKET
+   DATA PAKET BAWAAN
+   (paket tambahan, ubahan, dan yang disembunyikan lewat panel admin
+    disimpan di admin-data.js, lihat bagian berikutnya)
    price: angka rupiah tanpa titik, atau null untuk "Hubungi kami"
    TODO: isi price tiap paket kalau harga Natakencana sudah ada.
    slug : nama unik untuk alamat detail (huruf kecil, pakai strip)
    ============================================================ */
-const PACKAGES = [
+const BUILTIN_PACKAGES = [
   { slug:"3-negara-7d6n", name:"Explore 3 Negara Asia 7D6N", dest:"Malaysia Singapore Thailand", type:"3 Negara", days:7, nights:6, flags:["my","sg","th"], color:"#4a0e5c,#a62aa3", price:null, tag:"", image:"",
     items:["Malaysia, Singapore, Thailand (Hatyai)","Jadwal Okt 2026 sampai Des 2027","Bisa berangkat dari seluruh kota di Indonesia"],
     schedule:["Keberangkatan mingguan, umumnya setiap Rabu. Di periode high season ada tambahan tanggal","Periode Okt 2026 sampai Des 2027","Bisa berangkat dari seluruh kota/airport di Indonesia","Meeting point: Bandara KLIA, Kuala Lumpur"],
@@ -269,6 +272,60 @@ const PACKAGES = [
 ];
 
 /* ============================================================
+   DATA DARI PANEL ADMIN (admin-data.js)
+   Panel admin (admin.html) menyimpan perubahan ke admin-data.js.
+   Isinya dibersihkan dulu di sini, lalu digabung dengan paket bawaan.
+   Bagian ini tidak perlu diubah.
+   ============================================================ */
+const ADMIN_IMG_RE = /^(?!.*\.\.)(?!.*\/\/)[A-Za-z0-9_-][A-Za-z0-9_\-.\/]{0,150}\.(png|jpe?g|webp|gif)$/i;
+const _aTxt = (v, max) => typeof v === "string" ? v.replace(/[<>`]/g, "").replace(/"/g, "”").replace(/'/g, "’").trim().slice(0, max || 600) : "";
+const _aIsoOk = x => { if (!/^\d{4}-\d{2}-\d{2}$/.test(x)) return false; const [y, m, d] = x.split("-").map(Number), dt = new Date(y, m - 1, d); return dt.getFullYear() === y && dt.getMonth() === m - 1 && dt.getDate() === d; };
+const _aImg = v => { const x = String(v || "").trim().replace(/^\//, ""); return ADMIN_IMG_RE.test(x) ? x : ""; };
+function cleanAdminPackage(p){
+  if (!p || typeof p !== "object" || Array.isArray(p)) return null;
+  const slug = typeof p.slug === "string" && /^[a-z0-9-]{1,80}$/.test(p.slug) ? p.slug : "";
+  const name = _aTxt(p.name, 150), dest = _aTxt(p.dest, 150), type = _aTxt(p.type, 40);
+  const days = parseInt(p.days, 10), nights = parseInt(p.nights, 10);
+  if (!slug || !name || !dest || !type || !(days > 0 && days < 100) || !(nights >= 0 && nights < 100)) return null;
+  const list = (v, n, len) => Array.isArray(v) ? v.slice(0, n).map(x => _aTxt(x, len)).filter(Boolean) : [];
+  const q = { slug, name, dest, type, days, nights };
+  q.color = typeof p.color === "string" && /^#[0-9a-f]{3,8}(,#[0-9a-f]{3,8}){0,3}$/i.test(p.color) ? p.color : "#3d0a4a,#7a0f78";
+  q.price = typeof p.price === "number" && isFinite(p.price) && p.price >= 0 ? Math.round(p.price) : null;
+  q.tag = _aTxt(p.tag, 30);
+  q.image = _aImg(p.image);
+  q.items = list(p.items, 8, 200);
+  const fl = Array.isArray(p.flags) ? p.flags.filter(c => typeof c === "string" && /^[a-z]{2}$/.test(c)).slice(0, 6) : [];
+  if (fl.length) q.flags = fl;
+  if (p.featured) q.featured = true;
+  const sc = list(p.schedule, 20, 300); if (sc.length) q.schedule = sc;
+  if (Array.isArray(p.departures)) {
+    const dep = p.departures.filter(x => typeof x === "string" && /^\d{4}-\d{2}-\d{2}\*?$/.test(x) && _aIsoOk(x.replace("*", ""))).slice(0, 400);
+    if (dep.length) q.departures = dep;
+  }
+  if (Array.isArray(p.daily) && p.daily.length === 2 && _aIsoOk(String(p.daily[0])) && _aIsoOk(String(p.daily[1])) && String(p.daily[0]) <= String(p.daily[1])) q.daily = [String(p.daily[0]), String(p.daily[1])];
+  const bonus = list(p.bonus, 20, 300); if (bonus.length) q.bonus = bonus;
+  if (Array.isArray(p.itinerary)) {
+    const it = p.itinerary.slice(0, 40).map(d => Array.isArray(d) ? [_aTxt(d[0], 200), _aTxt(d[1], 3000), _aTxt(d[2], 200)] : null).filter(d => d && d[0] && d[1]);
+    if (it.length) q.itinerary = it;
+  }
+  q.included = list(p.included, 80, 2000); q.excluded = list(p.excluded, 80, 2000);
+  q.costs = list(p.costs, 80, 2000); q.terms = list(p.terms, 150, 2000);
+  return q;
+}
+function cleanAdminDoc(d){ const src = _aImg(d && d.src); return src ? { src, cap: _aTxt(d.cap, 200), cat: _aTxt(d.cat, 40) } : null; }
+
+const ADMIN = (typeof window !== "undefined" && window.ADMIN_DATA && typeof window.ADMIN_DATA === "object") ? window.ADMIN_DATA : {};
+const ADMIN_DOCS = Array.isArray(ADMIN.docs) ? ADMIN.docs.map(cleanAdminDoc).filter(Boolean) : [];
+const PACKAGES = (() => {
+  const hidden = new Set(Array.isArray(ADMIN.hidden) ? ADMIN.hidden.filter(x => typeof x === "string") : []);
+  const over = new Map((Array.isArray(ADMIN.packages) ? ADMIN.packages : []).map(cleanAdminPackage).filter(Boolean).map(p => [p.slug, p]));
+  const used = new Set(), out = [];
+  BUILTIN_PACKAGES.forEach(b => { used.add(b.slug); if (!hidden.has(b.slug)) out.push(over.get(b.slug) || b); });
+  over.forEach((p, slug) => { if (!used.has(slug) && !hidden.has(slug)) out.push(p); });
+  return out.filter(p => p.featured).concat(out.filter(p => !p.featured));   // paket unggulan tampil paling depan
+})();
+
+/* ============================================================
    Bagian di bawah ini tidak perlu diubah
    ============================================================ */
 const wa = msg => `https://wa.me/${SITE.waNumber}?text=${encodeURIComponent(msg)}`;
@@ -276,16 +333,16 @@ const rupiah = n => "Rp " + n.toLocaleString("id-ID");
 const findPackage = slug => PACKAGES.find(p => p.slug === slug);
 
 const NAV = [
-  ["home",        "index.html",        "Beranda"],
-  ["paket",       "paket.html",        "Paket Wisata"],
-  ["layanan",     "layanan.html",      "Layanan"],
-  ["dokumentasi", "dokumentasi.html",  "Dokumentasi"],
-  ["kontak",      "kontak.html",       "Kontak"]
+  ["home",        "/",        "Beranda"],
+  ["paket",       "/paket",        "Paket Wisata"],
+  ["layanan",     "/layanan",      "Layanan"],
+  ["dokumentasi", "/dokumentasi",  "Dokumentasi"],
+  ["kontak",      "/kontak",       "Kontak"]
 ];
 
 function packageCard(p){
   const msg = `Halo Natakencana, saya tertarik paket ${p.name} (${p.days} hari ${p.nights} malam). Boleh minta jadwal dan harga terbaru?`;
-  const detail = `detail.html?p=${p.slug}`;
+  const detail = `/detail?p=${p.slug}`;
   const price = p.price
     ? `<small>Mulai dari</small><strong>${rupiah(p.price)}</strong>/orang`
     : `<small>Harga</small><strong>Hubungi kami</strong>`;
@@ -319,7 +376,7 @@ function renderHeader(active){
   return `
   <header>
     <div class="wrap nav">
-      <a href="index.html" class="brand" aria-label="${SITE.name}">
+      <a href="/" class="brand" aria-label="${SITE.name}">
         <img src="logo.png" alt="Logo Natakencana Tours &amp; Transport" width="56" height="56">
       </a>
       <nav id="menu" aria-label="Menu utama"><ul>${links}</ul></nav>
@@ -335,7 +392,7 @@ function renderFooter(){
     <div class="wrap">
       <div class="foot-grid">
         <div>
-          <a class="foot-brand" href="index.html"><img src="logo.png" alt="${SITE.name}" width="64" height="64"></a>
+          <a class="foot-brand" href="/"><img src="logo.png" alt="${SITE.name}" width="64" height="64"></a>
           <p>Paket tour dan layanan transportasi untuk perjalanan yang nyaman dan terencana.</p>
         </div>
         <div>
