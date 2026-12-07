@@ -35,7 +35,7 @@
         <p>Paket wisata Malaysia, Singapore, dan Thailand, tiket pesawat, dan transportasi. Ceritakan rencana Anda, kami siapkan perjalanannya.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" data-wa="Halo Natakencana, saya ingin konsultasi gratis untuk rencana liburan." href="#">Konsultasi Gratis</a>
-          <a class="btn btn-ghost" href="paket.html">Lihat Semua Paket</a>
+          <a class="btn btn-ghost" href="/paket">Lihat Semua Paket</a>
         </div>
         <ul class="hero-points">
           <li>Itinerari jelas</li>
@@ -49,7 +49,7 @@
 
   <section class="finder" aria-label="Cari paket">
     <div class="wrap">
-      <form class="finder-box" id="finder" action="paket.html" method="get">
+      <form class="finder-box" id="finder" action="/paket" method="get">
         <div class="field">
           <label for="fDest">Tujuan</label>
           <select id="fDest" name="dest"><option value="all">Semua tujuan</option></select>
@@ -84,7 +84,7 @@
         <p>Tanggal keberangkatan dan harga bisa berubah mengikuti musim. Klik tombol pesan untuk tanya jadwal terbaru.</p>
       </div>
       <div class="grid" id="pkgGrid"></div>
-      <div class="more"><a class="btn btn-outline" href="paket.html">Lihat semua paket</a></div>
+      <div class="more"><a class="btn btn-outline" href="/paket">Lihat semua paket</a></div>
     </div>
   </section>
 
@@ -100,7 +100,7 @@
         <article class="service"><div class="ico" aria-hidden="true">🚌</div><h3>Transportasi</h3><p>Sewa kendaraan dan antar-jemput untuk perjalanan wisata, keluarga, atau rombongan.</p></article>
         <article class="service"><div class="ico" aria-hidden="true">🛂</div><h3>Terpercaya</h3><p>Kami mendampingi dari persiapan dokumen sampai Anda kembali pulang.</p></article>
       </div>
-      <div class="more"><a class="btn btn-outline" href="layanan.html">Selengkapnya tentang layanan</a></div>
+      <div class="more"><a class="btn btn-outline" href="/layanan">Selengkapnya tentang layanan</a></div>
     </div>
   </section>
 
@@ -148,6 +148,7 @@
 
 <div id="site-footer"></div>
 
+<script src="admin-data.js"></script>
 <script src="site.js"></script>
 <script>
   // Isi pilihan tujuan dan tampilkan 3 paket unggulan di beranda
@@ -155,6 +156,10 @@
     const fDest = document.getElementById("fDest");
     [...new Set(PACKAGES.map(p => p.dest))].forEach(d => {
       const o = document.createElement("option"); o.value = d; o.textContent = d; fDest.appendChild(o);
+    });
+    const fType = document.getElementById("fType");
+    [...new Set(PACKAGES.map(p => p.type))].filter(v => ![...fType.options].some(o => o.value === v)).forEach(v => {
+      const o = document.createElement("option"); o.value = v; o.textContent = v; fType.appendChild(o);   // jenis baru dari panel admin
     });
     document.getElementById("pkgGrid").innerHTML = PACKAGES.slice(0, 3).map(packageCard).join("");
   });
