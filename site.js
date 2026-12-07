@@ -7,13 +7,13 @@ const SITE = {
   name: "Natakencana",
   fullName: "Natakencana Tours & Transport",
   tagline: "Tours & Transport",
-  waNumber: "62XXXXXXXXXXX",          // GANTI: format 62..., tanpa tanda + atau 0 di depan
-  waDisplay: "08XX-XXXX-XXXX",        // GANTI: nomor yang tampil di website
-  email: "",                           // isi jika ada, kosong = tidak ditampilkan
-  instagram: "",                       // isi username tanpa @, kosong = tidak ditampilkan
-  tiktok: "",                          // isi username tanpa @, kosong = tidak ditampilkan
-  facebook: "",
-  website: "",                         // contoh: "www.natakencana.com", kosong = tidak ditampilkan
+  waNumber: "6281385243263",          // GANTI: format 62..., tanpa tanda + atau 0 di depan
+  waDisplay: "0813-8524-3263",        // GANTI: nomor yang tampil di website
+  email: "info.natakencanaofficial@gmail.com",                           // isi jika ada, kosong = tidak ditampilkan
+  instagram: "natakencana_official",                       // isi username tanpa @, kosong = tidak ditampilkan
+  tiktok: "natakencana_official",                          // isi username tanpa @, kosong = tidak ditampilkan
+  facebook: "nata kencana",
+  website: "www.natakencana.com",                         // contoh: "www.natakencana.com", kosong = tidak ditampilkan
   address: "",                         // isi alamat kantor, kosong = tidak ditampilkan
   hours: "Senin sampai Sabtu, 09.00 sampai 17.00",
   pixelId: ""                          // isi ID Meta Pixel milik Natakencana jika ada
