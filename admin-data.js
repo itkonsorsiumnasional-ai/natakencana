@@ -3,7 +3,7 @@ window.ADMIN_DATA = {
     {
       "slug": "3-negara-7d6n",
       "name": "Explore 3 Negara Asia 7D6N",
-      "dest": "Malaysia Singapore Thailand",
+      "dest": "Tour 3 Negara Asia",
       "type": "3 Negara",
       "days": 7,
       "nights": 6,
@@ -193,7 +193,7 @@ window.ADMIN_DATA = {
     {
       "slug": "3-negara-bangkok-pattaya-8d7n",
       "name": "Tour 3 Negara Asia 8D7N Bangkok Pattaya",
-      "dest": "Malaysia Singapore Thailand",
+      "dest": "Tour 3 Negara Asia",
       "type": "3 Negara",
       "days": 8,
       "nights": 7,
@@ -382,7 +382,7 @@ window.ADMIN_DATA = {
     {
       "slug": "2-negara-4d3n",
       "name": "Tour 2 Negara Malaysia Singapore 4D3N",
-      "dest": "Malaysia Singapore",
+      "dest": "Tour 2 Negara Asia",
       "type": "2 Negara",
       "days": 4,
       "nights": 3,
@@ -553,7 +553,7 @@ window.ADMIN_DATA = {
     {
       "slug": "2-negara-5d4n",
       "name": "Tour 2 Negara Malaysia Singapore 5D4N",
-      "dest": "Malaysia Singapore",
+      "dest": "Tour 2 Negara Asia",
       "type": "2 Negara",
       "days": 5,
       "nights": 4,
@@ -904,7 +904,7 @@ window.ADMIN_DATA = {
     {
       "slug": "bangkok-pattaya-kanchanaburi-5d4n-tiket-pp",
       "name": "BANGKOK PATTAYA KANCHANABURI 5D4N",
-      "dest": "Bangkok - Pattaya - Kanchanaburi, Thailand",
+      "dest": "Thailand",
       "type": "International Tour",
       "days": 5,
       "nights": 4,
@@ -1013,7 +1013,7 @@ window.ADMIN_DATA = {
     {
       "slug": "bangkok-pattaya-khaoyai-5d4n-tiket-pp",
       "name": "BANGKOK PATTAYA KHAOYAI 5D4N",
-      "dest": "Bangkok - Pattaya - Khaoyai, Thailand",
+      "dest": "Thailand",
       "type": "International Tour",
       "days": 5,
       "nights": 4,
@@ -1088,7 +1088,7 @@ window.ADMIN_DATA = {
     },
     {
       "slug": "09-hari-china-changsha-chongqing-fenghuang-zhangjiajie-by-ma",
-      "name": "09 HARI CHINA CHANGSHA - CHONGQING - FENGHUANG - ZHANGJIAJIE BY MALAYSIA AIRLINES",
+      "name": "CHINA CHANGSHA - CHONGQING - FENGHUANG - ZHANGJIAJIE BY MALAYSIA AIRLINES",
       "dest": "China",
       "type": "International Tour",
       "days": 9,
