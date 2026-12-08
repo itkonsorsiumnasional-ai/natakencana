@@ -128,14 +128,20 @@
 <script>
   /* ===== EDIT DI SINI: isi dengan data kontak yang benar ===== */
   const KONTAK = {
-    wa:      "",                           // contoh: "0812-3456-7890" (tampilan saja; link WhatsApp memakai wa() dari site.js)
+    wa:      "0813-8524-3263",                           // contoh: "0812-3456-7890" (tampilan saja; link WhatsApp memakai wa() dari site.js)
     telp:    "",                           // contoh: "021-1234567"
-    email:   "",                           // contoh: "info@natakencana.com"
+    email:   "info.natakencanaofficial@gmail.com",                           // contoh: "info@natakencana.com"
     kantor: [
-      // Isi kantor Natakencana di sini. Contoh satu kantor:
-      // { tag: "Kantor Pusat", nama: "Nama Kantor", alamat: "Alamat lengkap", telp: "(021) 1234 5678" }
+      // Format: { tag, nama, alamat, telp (boleh dikosongkan), peta (opsional) }
+      // peta = kata pencarian khusus untuk Google Maps. Kalau kosong, alamat yang dipakai.
+      { tag: "Kantor Pusat", nama: "Kantor Natakencana",
+        alamat: "Ruko Pasar Modern / Graha Auto Sparepart Blok KE-09, Jl. Boulevard Graha Raya Bintaro, Kota Tangerang, Banten" },
+      { tag: "Cabang", nama: "Kantor Graha Raya Bintaro",
+        alamat: "Ruko Venice Blok JE No.8, Jl. Boulevard Graha Raya Bintaro, Tangerang Selatan" },
+      { tag: "Cabang", nama: "Kantor Bekasi",
+        alamat: "Ruko Kalimas Blok A 12, Jl. Chairil Anwar, Bekasi Timur" }
     ],
-    instagram: "",
+    instagram: "@natakencana_official",
     jam:     "Senin - Sabtu, 09.00 - 17.00 WIB",
     jamCatatan: "Di luar jam kerja, pesan tetap kami balas di hari berikutnya."
   };
@@ -171,7 +177,7 @@
         <h2>Kunjungi Kantor Kami</h2>
         <p>Alamat dan lokasi kantor Natakencana.</p>
         <div class="k-ogrid">${kantor.map(k => {
-          const q = encodeURIComponent(k.alamat);
+          const q = encodeURIComponent(k.peta || k.alamat);
           return `<article class="k-office">
             <iframe title="Peta ${esc(k.nama)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=${q}&output=embed"></iframe>
             <div class="k-obody">
