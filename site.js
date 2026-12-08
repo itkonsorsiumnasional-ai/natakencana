@@ -13,6 +13,7 @@ const SITE = {
   instagram: "natakencana_official",                       // isi username tanpa @, kosong = tidak ditampilkan
   tiktok: "natakencana_official",                          // isi username tanpa @, kosong = tidak ditampilkan
   facebook: "natakencna",
+  threads: "natakencana_official",                       // username Threads (biasanya sama dengan Instagram), kosong = tidak ditampilkan
   website: "www.natakencana.com",                         // contoh: "www.natakencana.com", kosong = tidak ditampilkan
   address: "",                         // isi alamat kantor, kosong = tidak ditampilkan
   hours: "Senin sampai Sabtu, 09.00 sampai 17.00",
@@ -402,6 +403,26 @@ function renderHeader(active){
   </header>`;
 }
 
+const SOC_ICONS = {
+  instagram: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>',
+  facebook: '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>',
+  threads: '<svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M6.321 6.016c-.27-.18-1.166-.802-1.166-.802.756-1.081 1.753-1.502 3.132-1.502.975 0 1.803.327 2.394.948s.928 1.509 1.005 2.644q.492.207.905.484c1.109.745 1.719 1.86 1.719 3.137 0 2.716-2.226 5.075-6.256 5.075C4.594 16 1 13.987 1 7.994 1 2.034 4.482 0 8.044 0 9.69 0 13.55.243 15 5.036l-1.36.353C12.516 1.974 10.163 1.43 8.006 1.43c-3.565 0-5.582 2.171-5.582 6.79 0 4.143 2.254 6.343 5.63 6.343 2.777 0 4.847-1.443 4.847-3.556 0-1.438-1.208-2.127-1.27-2.127-.236 1.234-.868 3.31-3.644 3.31-1.618 0-3.013-1.118-3.013-2.582 0-2.09 1.984-2.847 3.55-2.847.586 0 1.294.04 1.663.114 0-.637-.54-1.728-1.9-1.728-1.25 0-1.566.405-1.967.868ZM8.716 8.19c-2.04 0-2.304.87-2.304 1.416 0 .878 1.043 1.168 1.6 1.168 1.02 0 2.067-.282 2.232-2.423a6.2 6.2 0 0 0-1.528-.161"/></svg>',
+  tiktok: '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>'
+};
+
+// Tombol media sosial mengambang (di atas tombol WhatsApp). Hanya yang sudah diisi di SITE yang tampil.
+function socialFloat(){
+  const list = [
+    ["instagram", "Instagram", SITE.instagram && `https://instagram.com/${SITE.instagram}`],
+    ["facebook",  "Facebook",  SITE.facebook  && `https://facebook.com/${SITE.facebook}`],
+    ["threads",   "Threads",   SITE.threads   && `https://www.threads.com/@${SITE.threads}`],
+    ["tiktok",    "TikTok",    SITE.tiktok    && `https://tiktok.com/@${SITE.tiktok}`]
+  ].filter(x => x[2]);
+  if (!list.length) return "";
+  return `<div class="soc-float" role="group" aria-label="Media sosial">` + list.map(([k, label, href]) =>
+    `<a class="soc soc-${k}" href="${href}" target="_blank" rel="noopener" aria-label="${label} ${SITE.name}" title="${label}">${SOC_ICONS[k]}</a>`).join("") + `</div>`;
+}
+
 function renderFooter(){
   return `
   <footer>
@@ -431,6 +452,7 @@ function renderFooter(){
       <p class="copy">© ${new Date().getFullYear()} ${SITE.fullName}. Semua hak dilindungi.</p>
     </div>
   </footer>
+  ${socialFloat()}
   <a class="wa-float" data-wa="Halo Natakencana, saya ingin bertanya tentang paket wisata." href="#" aria-label="Chat WhatsApp">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5zM12 21.9c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 0 1 2.1 12C2.1 6.5 6.5 2.1 12 2.1S21.9 6.5 21.9 12 17.5 21.9 12 21.9zm5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
     <span>Chat WhatsApp</span>
