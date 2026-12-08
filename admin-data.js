@@ -900,6 +900,347 @@ window.ADMIN_DATA = {
         "Alur pendaftaran: pilih periode keberangkatan, pilih bandara kedatangan di Bangkok, kirim paspor dan sertifikat vaksin booster, terima invoice, bayar DP atau pelunasan, terima tiket pesawat, hubungi local guide, lalu terima itinerary final.",
         "Dengan membayar DP atau pelunasan, peserta dianggap sudah membaca dan menyetujui seluruh syarat dan ketentuan."
       ]
+    },
+    {
+      "slug": "bangkok-pattaya-kanchanaburi-5d4n-tiket-pp",
+      "name": "BANGKOK PATTAYA KANCHANABURI 5D4N",
+      "dest": "Bangkok - Pattaya - Kanchanaburi, Thailand",
+      "type": "International Tour",
+      "days": 5,
+      "nights": 4,
+      "color": "#3d0a4a,#7a0f78",
+      "price": 7850000,
+      "tag": "",
+      "image": "img/bangkok-pattaya-kanchanaburi-5-mxegikuv.jpg",
+      "items": [
+        "Bangkok - Pattaya - Kanchanaburi, Thailand",
+        "5 hari 4 malam"
+      ],
+      "itinerary": [
+        [
+          "DAY 1: ARRIVAL - BANGKOK (NO MEALS)",
+          "Setibanya di Bangkok, peserta akan dijemput di bandara oleh tim lokal. Selanjutnya transfer menuju hotel untuk check-in dan beristirahat. Bermalam di Bangkok. Tidak termasuk makan.",
+          "Hotel di Bangkok"
+        ],
+        [
+          "DAY 2: BANGKOK - PATTAYA (BREAKFAST / LUNCH / DINNER)",
+          "Sarapan pagi di hotel. Setelah sarapan, check-out hotel dan memulai perjalanan menuju Pattaya.\n\nKunjungan pertama ke Honey Bee Farm. Selanjutnya mengunjungi Great and Grand Sweet Destination.\n\nMelanjutkan perjalanan dengan bus tour menuju The Valley of Dinosaurs (Dinosaurs Park), kemudian mengunjungi Nongnooch Village termasuk pertunjukan Thai Culture and Elephant Show.\n\nMakan siang prasmanan di Nongnooch Village.\n\nSetelah itu mengunjungi Laser Buddha Hill dan Erawadee Herb Shop. Perjalanan dilanjutkan menuju Pattaya Beach di area Hard Rock Cafe.\n\nPeserta memiliki pilihan untuk mengikuti optional cabaret show dengan biaya sendiri.\n\nMakan malam di restoran lokal. Setelah itu check-in hotel di Pattaya.",
+          "Hotel di Pattaya"
+        ],
+        [
+          "DAY 3: PATTAYA - BANGKOK (BREAKFAST / LUNCH)",
+          "Sarapan pagi di hotel, kemudian check-out hotel dan kembali menuju Bangkok.\n\nMengunjungi Gems Gallery Museum of The Stone dengan pengalaman Train Ride.\n\nSelanjutnya kembali ke Bangkok dan mengunjungi Dried Food Local Product Center.\n\nBerbelanja di Platinum Fashion Mall dan makan siang di Platinum Mall.\n\nSetelah makan siang, mengunjungi Wat Arun (Temple of Dawn atau Kuil Fajar).\n\nKemudian menikmati wisata Chaophraya River dengan perahu wisata menuju Icon Siam Mall dan Sook Siam Floating Market in The Mall.\n\nPada malam hari, peserta dapat mengunjungi Asia Tique The Riverfront Night Market dengan biaya sendiri.\n\nSetelah rangkaian acara selesai, check-in hotel di Bangkok.",
+          "Hotel di Bangkok"
+        ],
+        [
+          "DAY 4: BANGKOK - KANCHANABURI - BANGKOK (BREAKFAST / LUNCH BOX)",
+          "Sarapan pagi di hotel, kemudian transfer menuju Kanchanaburi.\n\nMengunjungi Kanchanaburi Skywalk untuk menikmati pemandangan panorama sungai dan pegunungan dengan Great Buddha Wat Tham Khao Laem.\n\nPukul 11.00 tiba di Tha Kilen Railway Station.\n\nPukul 11.20 naik kereta menuju Tham Krasae Bridge.\n\nMengunjungi Tham Krasae Cave, gua bersejarah dari Perang Dunia II.\n\nMenikmati makan siang dalam bentuk lunch box.\n\nSelanjutnya mengunjungi Kanchanaburi Safari Park, termasuk bus tour di dalam Safari Park dan kesempatan berinteraksi dengan jerapah.\n\nKemudian mengunjungi Wat Tham Suea (Tiger Cave Temple). Tiket cable car tidak termasuk.\n\nSetelah seluruh rangkaian acara selesai, kembali menuju hotel di Bangkok.",
+          "Hotel di Bangkok"
+        ],
+        [
+          "DAY 5: DEPARTURES (BREAKFAST)",
+          "Sarapan pagi di hotel. Setelah sarapan, peserta menunggu penjemputan untuk transfer menuju bandara. Perjalanan tour selesai.",
+          ""
+        ]
+      ],
+      "included": [
+        "Tiket pesawat PP (pulang-pergi).",
+        "Akomodasi hotel sesuai pilihan.",
+        "Transportasi selama perjalanan sesuai program.",
+        "Driver/Guide berbahasa Indonesia (Indonesia Speaking).",
+        "Makan dan tour sesuai program perjalanan.",
+        "Air mineral 1 botol per hari ukuran 600 ml.",
+        "Tiket masuk objek wisata sesuai program.",
+        "Kunjungan ke Honey Bee Farm.",
+        "Kunjungan ke Great and Grand Sweet Destination.",
+        "Bus tour ke The Valley of Dinosaurs (Dinosaurs Park).",
+        "Kunjungan ke Nongnooch Village.",
+        "Pertunjukan Thai Culture and Elephant Show di Nongnooch Village.",
+        "Makan siang prasmanan di Nongnooch Village.",
+        "Kunjungan ke Laser Buddha Hill.",
+        "Kunjungan ke Erawadee Herb Shop.",
+        "Kunjungan ke Pattaya Beach at Hard Rock Cafe.",
+        "Kunjungan ke Gems Gallery Museum of The Stone dengan Train Ride.",
+        "Kunjungan ke Dried Food Local Product Center.",
+        "Kunjungan ke Platinum Fashion Mall.",
+        "Makan siang di Platinum Mall.",
+        "Kunjungan ke Wat Arun (Kuil Fajar).",
+        "Wisata Chaophraya River menggunakan perahu wisata menuju Icon Siam Mall dan Sook Siam Floating Market in The Mall.",
+        "Kunjungan ke Kanchanaburi Skywalk.",
+        "Perjalanan kereta dari Tha Kilen Railway Station menuju Tham Krasae Bridge.",
+        "Kunjungan ke Tham Krasae Cave.",
+        "Makan siang dalam bentuk lunch box pada hari ke-4.",
+        "Kunjungan ke Kanchanaburi Safari Park.",
+        "Bus tour di dalam Kanchanaburi Safari Park.",
+        "Kesempatan berinteraksi dengan jerapah di Safari Park.",
+        "Kunjungan ke Wat Tham Suea (Tiger Cave Temple)."
+      ],
+      "excluded": [
+        "Bagasi pesawat PP.",
+        "Tips Driver dan Guide sebesar Rp480.000/pax.",
+        "Asuransi perjalanan jika masih diperlukan.",
+        "Biaya lain di luar paket.",
+        "Biaya pribadi seperti obat-obatan.",
+        "Biaya laundry.",
+        "Biaya minibar.",
+        "Biaya telepon.",
+        "Biaya layanan kamar (room service).",
+        "Pengeluaran pribadi lainnya yang tidak tercantum dalam fasilitas paket.",
+        "Optional Tour.",
+        "Optional Cabaret Show di Pattaya.",
+        "Pengeluaran makan malam di Asia Tique The Riverfront Night Market.",
+        "Cable car di Wat Tham Suea (Tiger Cave Temple)."
+      ],
+      "costs": [],
+      "terms": [
+        "INFORMASI DAN PERSYARATAN PEMESANAN",
+        "1. Keberangkatan SIC minimal 2 orang.",
+        "2. Pemesanan disertai Copy Passport dan pembayaran uang muka (Non Refundable).",
+        "3. Pelunasan paling lambat 14 hari sebelum tanggal keberangkatan.",
+        "4. Harga tidak berlaku untuk periode High Season 2026.",
+        "5. Tipping Supir/Guide dibayarkan saat pelunasan.",
+        "6. Biaya pembatalan oleh peserta mengikuti ketentuan waktu pembatalan.",
+        "7. A. Pembatalan lebih dari 20 hari sebelum keberangkatan dikenakan biaya sebesar deposit tour.",
+        "7. B. Pembatalan kurang dari 20 hari sebelum keberangkatan dikenakan biaya 100% dari harga tour.",
+        "8. Dalam keadaan Force Majeure/terpaksa/tidak teratasi karena gelombang, cuaca, bencana alam, kerusuhan, suasana mencekam dan lain-lain, atau meninggalnya peserta tour baik akibat dari penyakit yang diderita atau kecelakaan pada saat tour, kehilangan koper dan barang bawaan lainnya, termasuk keterlambatan atau pembatalan dari pihak maskapai, perubahan rencana perjalanan dapat dirubah baik susunan maupun jadwalnya tanpa pemberitahuan terlebih dahulu.",
+        "9. Perubahan susunan maupun jadwal perjalanan dilakukan demi kepentingan dan keamanan seluruh rombongan.",
+        "10. Dalam keadaan tersebut, TRAVEL AGENT tidak bertanggung jawab menanggung ataupun mengembalikan biaya atau uang atas service yang sudah dibayarkan yang tidak digunakan, termasuk dan tidak terbatas pada biaya tambahan.",
+        "11. Wajib FULL VAKSIN.",
+        "12. Demi kelancaran tour, acara perjalanan dapat berubah tanpa pemberitahuan terlebih dahulu.",
+        "13. Dengan membayar biaya tour, peserta dianggap memahami dan menyetujui syarat dan kondisi yang tertera dalam brosur."
+      ]
+    },
+    {
+      "slug": "bangkok-pattaya-khaoyai-5d4n-tiket-pp",
+      "name": "BANGKOK PATTAYA KHAOYAI 5D4N",
+      "dest": "Bangkok - Pattaya - Khaoyai, Thailand",
+      "type": "International Tour",
+      "days": 5,
+      "nights": 4,
+      "color": "#3d0a4a,#7a0f78",
+      "price": 7650000,
+      "tag": "",
+      "image": "img/bangkok-pattaya-khaoyai-5d4n-t-mxegjkko.jpg",
+      "items": [
+        "Bangkok - Pattaya - Khaoyai, Thailand",
+        "5 hari 4 malam"
+      ],
+      "itinerary": [
+        [
+          "DAY 1: ARR - BANGKOK (NO MEALS)",
+          "Dijemput di bandara, lalu check in hotel, bermalam di Bangkok.",
+          "Hotel di Bangkok sesuai pilihan"
+        ],
+        [
+          "DAY 2: BANGKOK - PATTAYA (BREAKFAST/LUNCH/DINNER)",
+          "Sarapan di Hotel, Check out from hotel, berkunjung ke Honey Bee farm, Great and Grand Sweet Destination, Bus tour to The Valley of Dinosaurs (Dinosaurs Park), Nongnooch Village (Include Thai Culture and Elephant Show) makan siang prasmanan di Nongnooch Village, Laser Buddha Hill, Erawadee Herb Shop, Pattaya Beach at Hard Rock Cafe, optional cabaret show, makan malam di Local restaurant, Check in hotel di Pattaya.",
+          "Hotel di Pattaya sesuai pilihan"
+        ],
+        [
+          "DAY 3: PATTAYA - BANGKOK (BREAKFAST/LUNCH COUPON)",
+          "Setelah sarapan di hotel, check out dari hotel, Kembali ke Bangkok, Gems Gallery Museum of The Stone with Train Ride, back Bangkok, Dried Food local Product Center, Platinum Fashion Mall, Lunch at Platinum Mall by Coupon THB150/pax, Wat Arun (Kuil Fajar), wisata Chaophraya River dengan perahu wisata ke Icon Siam Mall & Sook Siam Floating Market in The Mall, an malam dengan biaya sendiri di Asia Tique the Riverfront Night Market, lalu check in hotel di Bangkok.",
+          "Hotel di Bangkok sesuai pilihan"
+        ],
+        [
+          "DAY 4: BANGKOK-KHAOYAI-BANGKOK (BREAKFAST/LUNCH)",
+          "Setelah sarapan di hotel, Pickup dari hotel jam 07.00 pagi, The Market Mall, lalu ke Khaoyai, Hokkaido Flower Park, makan siang di local resto, Photo stop at Toscana Valley, free time playing with Alpaca at Khmong Alpaca Khaoyai, Floryday Khaoyai Cafe & Flower (biaya pribadi), Blossom Bloom, back to Bangkok, back to Hotel.",
+          "Hotel di Bangkok sesuai pilihan"
+        ],
+        [
+          "DAY 5: DEPARTURES (BREAKFAST)",
+          "Setelah sarapan di Hotel, menunggu dijemput ke bandara.",
+          ""
+        ]
+      ],
+      "included": [
+        "Tiket Pesawat PP.",
+        "Akomodasi Hotel sesuai Pilihan.",
+        "Transportasi.",
+        "Driver/Guide (indonesia speaking).",
+        "Makan dan tour sesuai program.",
+        "Air Mineral 1 botol per day (600ml).",
+        "Tiket Masuk Objek Wisata."
+      ],
+      "excluded": [
+        "Bagasi Pesawat PP.",
+        "Tips Driver & Guide Rp 480.000/pax.",
+        "Asuransi Perjalanan jika masih perlu.",
+        "Biaya lain di luar paket.",
+        "Biaya Pribadi (Obat-obatan, Laundry, Minibar, Telp, Layanan Kamar dll.).",
+        "Optional Tour."
+      ],
+      "costs": [],
+      "terms": [
+        "INFORMASI & PERSYARATAN PEMESANAN",
+        "1. Keberangkatan SIC minimal 2 orang.",
+        "2. Pemesanan disertai Copy Pasport dan pembayaran uang muka (Non Refundable).",
+        "3. Pelunasan paling lambat 14 hari sebelum tanggal keberangkatan.",
+        "4. Harga tidak berlaku untuk Periode High Season 2026.",
+        "5. Tipping Supir/Guide dibayarkan saat pelunasan*.",
+        "6. Biaya pembatalan oleh peserta dalam waktu:",
+        "7. A. Lebih dari 20 hari sebelum keberangkatan dikenakan biaya sebesar deposit tour.",
+        "B. Kurang dari 20 hari sebelum keberangkatan dikenakan biaya 100% dari harga tour.",
+        "8. Dalam keadaan Force Majeure/terpaksa/tidak teratasi karena gelombang, cuaca bencana alam, kerusuhan, suasana mencekam dan lain-lain, atau meninggalnya peserta tour baik akibat dari penyakit yang diderita atau kecelakaan pada saat tour, kehilangan koper dan barang bawaan lainnya, termasuk keterlambatan atau pembatalan dari pihak maskapai, perubahan rencana perjalanan dapat dirubah baik susunan maupun jadwalnya tanpa pemberitahuan terlebih dahulu, hal ini demi kepentingan dan keamanan seluruh rombongan. Dalam hal ini, TRAVEL AGENT tidak bertanggung jawab menanggung ataupun mengembalikan biaya atau uang atas service yang sudah dibayarkan yang tidak digunakan, termasuk dan tidak terbatas pada biaya tambahan.",
+        "9. Wajib FULL VAKSIN.",
+        "10. Demi kelancaran tour, acara perjalanan dapat berubah tanpa pemberitahuan terlebih dahulu.",
+        "11. Dengan membayar biaya tour, Anda dianggap memahami dan menyetujui syarat dan kondisi yang tertera dalam brosur."
+      ]
+    },
+    {
+      "slug": "09-hari-china-changsha-chongqing-fenghuang-zhangjiajie-by-ma",
+      "name": "09 HARI CHINA CHANGSHA - CHONGQING - FENGHUANG - ZHANGJIAJIE BY MALAYSIA AIRLINES",
+      "dest": "Changsha - Fenghuang - Chongqing - Zhangjiajie, China",
+      "type": "International Tour",
+      "days": 9,
+      "nights": 8,
+      "color": "#3d0a4a,#7a0f78",
+      "price": 10490000,
+      "tag": "",
+      "image": "img/09-hari-china-changsha-chongqi-mxegr4x7.jpg",
+      "items": [
+        "Changsha - Fenghuang - Chongqing - Zhangjiajie, China",
+        "9 hari 8 malam"
+      ],
+      "departures": [
+        "2027-03-27",
+        "2027-04-18",
+        "2027-04-20",
+        "2027-05-08",
+        "2027-05-22"
+      ],
+      "itinerary": [
+        [
+          "DAY 1: JAKARTA - KUALA LUMPUR - CHANGSHA (-)",
+          "Peserta melakukan penerbangan dari Jakarta menuju Changsha dengan transit di Kuala Lumpur. Penerbangan MH716 dengan rute CGK-KUL pukul 12:15-15:25. Kemudian melanjutkan penerbangan MH520 dengan rute KUL-CSX pukul 20:00-01:05+1. Tiba di Changsha pada dini hari hari kedua. Setelah tiba, peserta melakukan check-in hotel.",
+          "Yuehui Hotel atau hotel setaraf bintang 4"
+        ],
+        [
+          "DAY 2: CHANGSHA - FENGHUANG (B/L/-)",
+          "Setelah tiba dan beristirahat, perjalanan dilanjutkan menuju Fenghuang menggunakan bus dengan estimasi perjalanan sekitar 6 jam. Setibanya di Fenghuang, peserta mengunjungi Tuojiang Scenery, Hongqiao Art Building, Wanming Tower, Shawan Scenic Spot, dan Shiban Old Street.",
+          "Phoenix International Hotel atau hotel setaraf bintang 4"
+        ],
+        [
+          "DAY 3: FENGHUANG - CHONGQING (B/L/D)",
+          "Perjalanan dilanjutkan dari Fenghuang menuju Chongqing menggunakan bus dengan estimasi perjalanan sekitar 5,5 jam. Setibanya di Chongqing, peserta mengunjungi Kuixinglou yang berada di lantai 22, Jiefangbei Street, dan menikmati Special Hotpot di Pipayuan.",
+          "Hilman Homeful Hotel atau hotel setaraf bintang 4"
+        ],
+        [
+          "DAY 4: CHONGQING (B/L/-)",
+          "Peserta mengunjungi Liziba Light Railway untuk photo stop. Selanjutnya mengunjungi Raffles City Mall dan Hongya Cave. Peserta juga memiliki pilihan mengikuti Chongqing Two Rivers Night Cruise dengan biaya tambahan RMB 300 per orang.",
+          "Hilman Homeful Hotel atau hotel setaraf bintang 4"
+        ],
+        [
+          "DAY 5: CHONGQING - ZHANGJIAJIE (B/L/-)",
+          "Perjalanan dilanjutkan dari Chongqing menuju Zhangjiajie menggunakan bus dengan estimasi perjalanan sekitar 6 jam. Setibanya di Zhangjiajie, peserta mengunjungi 72 Odd Building.",
+          "Hanting Hotel atau hotel setaraf bintang 4"
+        ],
+        [
+          "DAY 6: ZHANGJIAJIE (B/L/-)",
+          "Peserta memiliki pilihan mengikuti optional tour Tianmen Mountain termasuk cable car, Glass Plank, dan Tianmen Cave termasuk escalator dengan biaya tambahan RMB 500 per orang. Selanjutnya mengunjungi Junsheng Sand Painting Gallery. Peserta juga memiliki pilihan menyaksikan Tianmen Fox Lady Show dengan biaya tambahan RMB 400 per orang.",
+          "Yunxi Meijing Hotel atau hotel setaraf bintang 4"
+        ],
+        [
+          "DAY 7: ZHANGJIAJIE (B/L/-)",
+          "Peserta mengunjungi Zhangjiajie National Forest Park, Yuanjiajie, dan menikmati Bailong Lift untuk perjalanan naik dan turun. Selanjutnya mengunjungi Avatar Mountain. Peserta memiliki pilihan mengunjungi Yellow Dragon Cave dengan biaya tambahan RMB 400 per orang.",
+          "Yunxi Meijing Hotel atau hotel setaraf bintang 4"
+        ],
+        [
+          "DAY 8: ZHANGJIAJIE - CHANGSHA - AIRPORT OUT - JAKARTA (B/L/-)",
+          "Peserta memiliki pilihan mengikuti optional tour Grand Canyon Glass Bridge dengan biaya tambahan RMB 500 per orang. Selanjutnya perjalanan kembali menuju Changsha menggunakan bus. Peserta memiliki waktu bebas di Huangxing Street apabila waktu memungkinkan. Setelah itu transfer menuju bandara untuk penerbangan menuju Jakarta dengan transit di Kuala Lumpur. Penerbangan MH521 dari CSX menuju KUL pukul 02:05+1 dan tiba pukul 06:50. Kemudian melanjutkan penerbangan MH711 dari KUL menuju CGK pukul 09:00 dan tiba pukul 10:15 pada hari kesembilan. End of service.",
+          ""
+        ],
+        [
+          "DAY 9: KUALA LUMPUR - JAKARTA (ARRIVAL)",
+          "Tiba di Jakarta menggunakan penerbangan Malaysia Airlines MH711 dengan rute KUL-CGK. Jadwal kedatangan pukul 10:15 pagi. Perjalanan tour selesai.",
+          ""
+        ]
+      ],
+      "included": [
+        "Tiket pesawat internasional kelas ekonomi.",
+        "Tiket pesawat bersifat non-refundable.",
+        "Tiket pesawat bersifat non-endorsable.",
+        "Tiket pesawat bersifat non-reroutable.",
+        "Airport Tax International (subject to change).",
+        "Makan sesuai acara perjalanan.",
+        "B = Breakfast atau makan pagi.",
+        "L = Lunch atau makan siang.",
+        "D = Dinner atau makan malam.",
+        "Akomodasi hotel bintang 4.",
+        "Akomodasi berdasarkan 1 kamar diisi oleh 2 orang dewasa (twin share).",
+        "Bagasi gratis 1 pc dengan berat maksimum 30 kg.",
+        "Hand carry gratis 1 pc dengan berat maksimum 7 kg.",
+        "Tour Leader yang berpengalaman.",
+        "Bus selama perjalanan sesuai program."
+      ],
+      "excluded": [
+        "Group Visa to China sebesar IDR 900.000.",
+        "Pengeluaran pribadi seperti mini bar, room service, telepon, laundry, dan lainnya.",
+        "Tour atau show tambahan (optional) selama perjalanan dengan biaya sekitar RMB 300 sampai RMB 500 per show.",
+        "Biaya kelebihan berat bagasi (excess/extra baggage).",
+        "Tipping untuk Guide, Driver, dan Tour Leader sebesar IDR 800.000, dibayarkan saat pelunasan tour.",
+        "Biaya Single Supplement bagi peserta yang menempati satu kamar sendiri.",
+        "Tiket tidak bisa extend.",
+        "Biaya karantina di China apabila diperlukan.",
+        "Asuransi perjalanan."
+      ],
+      "costs": [],
+      "terms": [
+        "SYARAT DAN KETENTUAN",
+        "A. DOWN PAYMENT TOUR",
+        "1. Pembayaran Down Payment (DP) sebesar Rp 6.000.000 per orang.",
+        "2. Down Payment (DP) harus dibayarkan maksimum 2 (dua) hari setelah melakukan reservasi.",
+        "3. Down Payment (DP) tidak dapat dikembalikan dengan alasan apa pun.",
+        "4. Pendaftaran kurang dari 30 hari sebelum keberangkatan harus langsung melakukan Full Payment atau pelunasan.",
+        "B. FULL PAYMENT / PELUNASAN TOUR",
+        "1. Full Payment atau pelunasan harus dilakukan 30 hari sebelum keberangkatan.",
+        "2. Bila belum melakukan pelunasan dalam waktu yang ditentukan, maka penyelenggara berhak menganggap peserta tour batal/cancel dan uang Down Payment (DP) hangus.",
+        "3. Full Payment tidak menunggu kepastian visa diterima atau tidak.",
+        "C. PEMBATALAN OLEH PESERTA TOUR",
+        "1. Pembatalan lebih dari 30 hari sebelum tanggal keberangkatan: deposit hangus.",
+        "2. Pembatalan kurang dari 30 hari sebelum tanggal keberangkatan: IDR 6.500.000 dan IDR 900.000 (jika daftar visa group) hangus.",
+        "3. Pembatalan kurang dari 14 hari sebelum tanggal keberangkatan: seluruh biaya hangus.",
+        "4. Peserta tidak bisa ganti tanggal untuk alasan apa pun, hanya bisa reservasi atau daftar ulang.",
+        "5. Pihak Airlines (MH/Malaysia Airlines) tidak memperbolehkan ganti nama atau ganti peserta. Peserta hanya bisa daftar lagi apabila seat masih tersedia. Jika tidak bisa berangkat, tiket hangus.",
+        "6. Jika terdapat kesalahan input data peserta (typo), terdapat biaya denda revisi typo data.",
+        "D. PEMBATALAN OLEH KONSORSIUM",
+        "1. Refund atau pengembalian sebesar 100%.",
+        "2. Deposit bisa dialihkan ke tanggal lain atau dikembalikan 100% apabila terjadi pembatalan reservasi dari Konsorsium.",
+        "E. KEBERANGKATAN",
+        "1. AGENT BLOCK GROUP",
+        "a. Group akan diberangkatkan apabila peserta mencapai minimum 22 peserta.",
+        "b. Konsorsium berhak membatalkan group apabila jumlah peserta dalam satu group kurang dari jumlah yang sudah ditentukan.",
+        "c. Biaya tambahan apabila group tetap ingin dijalankan meskipun jumlah peserta di bawah minimum 22 peserta:",
+        "Total keberangkatan 21 peserta: tambahan IDR 7.000.000 per group atau IDR 333.000 per pax.",
+        "Total keberangkatan 20 peserta: tambahan IDR 14.000.000 per group atau IDR 700.000 per pax.",
+        "Total keberangkatan 19 peserta: tambahan IDR 21.000.000 per group atau IDR 1.105.000 per pax.",
+        "Total keberangkatan 18 peserta: tambahan IDR 28.000.000 per group atau IDR 1.555.000 per pax.",
+        "2. CONSORTIUM",
+        "a. Group akan diberangkatkan apabila peserta mencapai minimum 19 peserta tanpa perubahan harga.",
+        "b. Konsorsium berhak membatalkan group apabila jumlah peserta consortium kurang dari jumlah yang sudah ditentukan.",
+        "F. FORCE MAJEURE / KEHILANGAN / KERUSAKAN BAGASI",
+        "1. Apabila terjadi Force Majeure atau kondisi di luar kendali seperti kehilangan, kerusakan, gangguan, keterlambatan sarana angkutan/transportasi, bencana alam, dan lain-lain yang dapat memengaruhi acara tour, acara akan diubah dan bersifat non-refundable atau tidak dapat dikembalikan. Biaya tour tidak termasuk segala pengeluaran tambahan yang disebabkan oleh Force Majeure.",
+        "2. Konsorsium tidak bertanggung jawab dan tidak dapat dituntut karena kecelakaan, kerusakan, kehilangan, dan keterlambatan bagasi oleh maskapai penerbangan, hotel, dan transportasi lainnya.",
+        "G. LAIN-LAIN",
+        "1. Wajib shopping stop di outlet atau pabrik pemerintahan di setiap kota yang ditentukan dan akan ada biaya denda jika tidak mengikuti shopping stop di outlet pemerintahan tersebut. Namun peserta tidak diwajibkan untuk membeli.",
+        "2. Demi kelancaran tour, urutan acara perjalanan dapat berubah sewaktu-waktu sesuai kondisi lapangan, namun tidak mengurangi isi tour yang ada.",
+        "3. Jika hotel-hotel yang ditetapkan dalam acara tour ternyata penuh, tour operator berhak mengganti dengan hotel lainnya yang setara.",
+        "H. Dengan membayar uang muka pendaftaran, peserta dianggap telah memahami dan menerima syarat dan kondisi di atas.",
+        "I. Tidak berlaku untuk Warga Negara China (pemegang paspor China).",
+        "SYARAT VISA GROUP",
+        "A. Melampirkan scan passport berwarna halaman 2 dan 3 secara full. Scan tidak boleh terkena pantulan cahaya, tidak boleh berbayang, dan tidak boleh tertutup benda apa pun atau jari.",
+        "1. Masa berlaku passport minimal 6 bulan dari tanggal keberangkatan tour.",
+        "2. Harap diperhatikan passport yang didaftarkan adalah passport terbaru. Jika saat keberangkatan membawa passport baru lainnya tanpa pemberitahuan, peserta tidak dapat berangkat karena kesalahan data.",
+        "B. Melampirkan softcopy pas foto terbaru atau foto selfie rapi. Tidak boleh mengenakan aksesoris apa pun seperti kacamata, softlens, dan perhiasan.",
+        "1. Dahi, mata, dan telinga wajib terlihat jelas.",
+        "2. Tatapan mata wajib melihat kamera.",
+        "3. Tidak boleh menggunakan baju putih atau abu-abu muda.",
+        "4. Boleh melampirkan foto berhijab jika pada saat keberangkatan nanti juga mengenakan hijab.",
+        "1. Biaya pengurusan Visa Group wajib dibayarkan sebelum proses pengurusan dimulai.",
+        "2. Setiap peserta wajib melengkapi seluruh dokumen yang dibutuhkan oleh tim tanpa kecuali.",
+        "3. Keputusan mendapatkan Visa Group sepenuhnya ditentukan oleh Kedutaan China.",
+        "4. Apabila Visa Group ditolak oleh Kedutaan, biaya tour dan tiket pesawat yang sudah issue tidak dapat dikembalikan atau tiket hangus.",
+        "5. Lampiran scan passport dan softcopy pas foto harus dalam format JPG, bukan PDF atau format lainnya."
+      ]
     }
   ],
   "hidden": [],
