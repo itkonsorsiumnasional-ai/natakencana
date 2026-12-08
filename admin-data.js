@@ -1101,9 +1101,6 @@ window.ADMIN_DATA = {
         "Changsha - Fenghuang - Chongqing - Zhangjiajie, China",
         "9 hari 8 malam"
       ],
-      "flags": [
-        "cn"
-      ],
       "departures": [
         "2027-02-16",
         "2027-02-19",
