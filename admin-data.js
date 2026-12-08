@@ -725,6 +725,181 @@ window.ADMIN_DATA = {
         "Alur pendaftaran: pilih periode keberangkatan, pilih kota berangkat, kirim paspor, terima invoice, bayar DP atau pelunasan, terima tiket pesawat, masuk grup WhatsApp H-4, lalu terima itinerary final.",
         "Dengan membayar DP atau pelunasan, peserta dianggap sudah membaca dan menyetujui seluruh syarat dan ketentuan."
       ]
+    },
+    {
+      "slug": "bangkok-pattaya-4d3n",
+      "name": "Tour Bangkok Pattaya 4D3N",
+      "dest": "Thailand",
+      "type": "Thailand",
+      "days": 4,
+      "nights": 3,
+      "color": "#5b0f6e,#f5b21b",
+      "price": 6450000,
+      "tag": "",
+      "image": "img/bangkok-pattaya-4d3n-mxeewa5z.jpg",
+      "items": [
+        "Bangkok dan Pattaya",
+        "Berangkat setiap hari, minimal 2 orang (SIC)",
+        "Periode Nov 2026 sampai Mar 2027"
+      ],
+      "schedule": [
+        "Berangkat setiap hari, bebas pilih tanggal",
+        "Keberangkatan SIC (tour gabungan), minimal 2 orang",
+        "Periode Nov 2026 sampai Mar 2027",
+        "Meeting point: Bandara Don Mueang atau Suvarnabhumi, Bangkok"
+      ],
+      "daily": [
+        "2026-11-01",
+        "2027-03-31"
+      ],
+      "itinerary": [
+        [
+          "DAY 1 : ARR - BANGKOK (NO MEALS)",
+          "Penjemputan di Bandara, lalu check in hotel, bermalam at Bangkok.",
+          ""
+        ],
+        [
+          "DAY 2 : BANGKOK - PATTAYA (BREAKFAST/LUNCH/DINNER)",
+          "Sarapan di Hotel, Check out from hotel, berkunjung ke Honey Bee farm, Great and Grand Sweet Destination, Bus tour to The Valley of Dinosaurs (Dinosaurs Park), Nongnooch Village (Include Thai Culture and Elephant Show) makan siang prasmanan di Nongnooch Village, Laser Buddha Hill, Erawadee Herb Shop, Pattaya Beach at Hard Rock Cafe, optional cabaret show, makan malam di Local restaurant, Check in hotel di Pattaya.",
+          ""
+        ],
+        [
+          "DAY 3 : PATTAYA - BANGKOK (BREAKFAST/LUNCH COUPON)",
+          "Setelah sarapan di hotel, check out dari hotel, Kembali ke Bangkok, Gems Gallery Museum of The Stone with Train Ride, back Bangkok, Dried Food local Product Center, Platinum Fashion Mall, Lunch at Platinum Mall by Coupon THB150/pax, Wat Arun (Kuil Fajar), wisata Chaophraya River dengan perahu wisata ke Icon Siam Mall & Sook Siam Floating Market in The Mall, an malam dengan biaya sendiri di Asia Tique the Riverfront Night Market, lalu check in hotel di Bangkok.",
+          ""
+        ],
+        [
+          "DAY 4 : DEPARTURES (BREAKFAST)",
+          "Setelah sarapa di Hotel, menunggu penjemputan ke Bandara.",
+          ""
+        ]
+      ],
+      "included": [
+        "Tiket pesawat pulang pergi",
+        "Akomodasi hotel sesuai pilihan",
+        "Transportasi",
+        "Driver/guide berbahasa Indonesia",
+        "Makan dan tour sesuai program",
+        "Air mineral 1 botol (600 ml) per hari",
+        "Tiket masuk objek wisata"
+      ],
+      "excluded": [
+        "Bagasi pesawat pulang pergi",
+        "Tips driver dan guide Rp 380.000/orang (dibayar saat pelunasan)",
+        "Asuransi perjalanan",
+        "Biaya pribadi (obat-obatan, laundry, minibar, telepon, layanan kamar, dan lainnya)",
+        "Optional tour"
+      ],
+      "costs": [
+        "Besaran DP paket tour (Land Tour + tiket pesawat) dikonfirmasi lewat WhatsApp. Pelunasan 20 hari sebelum tanggal keberangkatan.",
+        "Pembelian Land Tour Only langsung pelunasan.",
+        "Tips driver dan guide Rp 380.000/orang dibayarkan saat pelunasan."
+      ],
+      "terms": [
+        "Tour SIC (Seat in Coach), yaitu tour gabungan, minimal 2 orang. Peserta berangkat dan check in mandiri, lalu bertemu tim Konsorsium atau local guide di Bandara Don Mueang atau Suvarnabhumi, Bangkok.",
+        "Nama yang didaftarkan harus sesuai paspor. Paspor wajib berlaku minimal 8 bulan saat berangkat, dan peserta wajib mengirim paspor serta sertifikat vaksin booster.",
+        "Makanan sesuai program (tanpa babi dan lard). Wajib mengunjungi dan masuk toko program pemerintah.",
+        "Tiket pesawat pulang pergi dikirim 20 hari sebelum keberangkatan. Kontak local guide melalui WhatsApp H-2, dan itinerary final dikirim 2 hari sebelum keberangkatan.",
+        "Peserta harus sehat jasmani dan rohani.",
+        "Petugas imigrasi berhak menolak atau tidak mengizinkan peserta melakukan perjalanan. Seluruh biaya akibat penolakan menjadi tanggung jawab peserta.",
+        "Konsorsium tidak bertanggung jawab atas transportasi penghubung dari dan ke bandara. Untuk transportasi dari atau ke Jakarta, disarankan membeli tiket yang bisa refund penuh atau dipindah tanggal.",
+        "Pembatalan atau pergantian peserta tidak diperkenankan. Jika peserta batal sebelum 30 hari keberangkatan, DP hangus. Jika sudah masuk 30 hari sebelum keberangkatan, wajib pelunasan.",
+        "Seluruh pembayaran, baik DP maupun pelunasan, tidak dapat dikembalikan dengan alasan apa pun, termasuk meninggal dunia dan kecelakaan medis.",
+        "Dalam keadaan force majeure (cuaca, bencana alam, kerusuhan, keterlambatan atau pembatalan maskapai, kehilangan koper, dan lainnya), susunan dan jadwal perjalanan dapat berubah tanpa pemberitahuan. Biaya layanan yang tidak terpakai tidak dikembalikan.",
+        "Harga tidak berlaku untuk periode high season. Itinerary dapat berubah tanpa pemberitahuan terlebih dahulu.",
+        "Alur pendaftaran: pilih periode keberangkatan, pilih bandara kedatangan di Bangkok, kirim paspor dan sertifikat vaksin booster, terima invoice, bayar DP atau pelunasan, terima tiket pesawat, hubungi local guide, lalu terima itinerary final.",
+        "Dengan membayar DP atau pelunasan, peserta dianggap sudah membaca dan menyetujui seluruh syarat dan ketentuan."
+      ]
+    },
+    {
+      "slug": "bangkok-damnoen-dinner-cruise-4d3n",
+      "name": "Bangkok Damnoen Dinner Cruise 4D3N",
+      "dest": "Thailand",
+      "type": "Thailand",
+      "days": 4,
+      "nights": 3,
+      "color": "#3d0a4a,#f5b21b",
+      "price": 6750000,
+      "tag": "",
+      "image": "img/bangkok-damnoen-dinner-cruise-mxeexdd1.jpg",
+      "items": [
+        "Bangkok dan Damnoen Saduak",
+        "Makan malam di kapal pesiar",
+        "Berangkat setiap hari, bebas pilih tanggal"
+      ],
+      "schedule": [
+        "Berangkat setiap hari, bebas pilih tanggal",
+        "Keberangkatan SIC (tour gabungan), minimal 2 orang",
+        "Periode Nov 2026 sampai Mar 2027",
+        "Meeting point: Bandara Don Mueang atau Suvarnabhumi, Bangkok"
+      ],
+      "daily": [
+        "2026-11-01",
+        "2027-03-31"
+      ],
+      "bonus": [
+        "Free Calypso Cabaret Show di Asiatique the Riverfront Night Market"
+      ],
+      "itinerary": [
+        [
+          "DAY 1 : ARR - BANGKOK (NO MEALS)",
+          "Penjemputan dari airport, Transfer untuk check in hotel, bermalam di Bangkok.",
+          ""
+        ],
+        [
+          "DAY 2 : BANGKOK - DAMNOEN (BREAKFAST/LUNCH/DINNER CRUISE)",
+          "Makan pagi di Hotel, pengantaran ke Damnoen Saduak Floating Market (include Boat Canal Tour sekitar 45-60 Menit), Meaklong Railway Market, Makan siang di Local Restaurant, Kembali ke Bangkok, Erawadee Herb Shop, Icon Siam & Sook Siam Floating Market di mall, including Chaophraya Dinner Cruise, Kembali ke hotel.",
+          ""
+        ],
+        [
+          "DAY 3 : BANGKOK CITY TOUR (BREAKFAST/LUNCH COUPON/DINNER)",
+          "Makan Pagi di Hotel, Gems Gallery Museum, Chaophraya River sightseeing with tourist boat, Wat Arun (Istana Kerajaan pertama di Bangkok), Wat Pak Nam (Patung Buddha Terbesar di Bangkok) additional boat activity Untuk pengambilan dokumentasi Foto sebesar THB300/pax, Khlong Bang Luang Baan Silapin (Floating Market Kuno), Lunch at local restaurant, Dried Food, Honey Bee Farm, Platinum Fashion Mall, Makan Malam di Local Restaurant, Free Calypso Cabaret Show di Asiatique the Riverfront Night Market, Kembali ke Hotel.",
+          ""
+        ],
+        [
+          "DAY 4 : DEPARTURES (BREAKFAST)",
+          "Setelah makan pagi di Hotel, Acara bebas sampai pengantaran ke airport.",
+          ""
+        ]
+      ],
+      "included": [
+        "Tiket pesawat pulang pergi",
+        "Akomodasi hotel bintang 3 / setaraf",
+        "Transportasi",
+        "Driver/guide berbahasa Indonesia",
+        "Makan dan tour sesuai program",
+        "Makan malam di cruise (hari ke-2)",
+        "Air mineral 1 botol (600 ml) per hari",
+        "Tiket masuk objek wisata"
+      ],
+      "excluded": [
+        "Bagasi pesawat pulang pergi",
+        "Tips driver dan guide Rp 380.000/orang (dibayar saat pelunasan)",
+        "Asuransi perjalanan",
+        "Biaya pribadi (obat-obatan, laundry, minibar, telepon, layanan kamar, dan lainnya)",
+        "Optional tour",
+        "Aktivitas perahu tambahan di Wat Pak Nam untuk foto dokumentasi THB 300/orang (opsional)"
+      ],
+      "costs": [
+        "Besaran DP paket tour (Land Tour + tiket pesawat) dikonfirmasi lewat WhatsApp. Pelunasan 20 hari sebelum tanggal keberangkatan.",
+        "Pembelian Land Tour Only langsung pelunasan.",
+        "Tips driver dan guide Rp 380.000/orang dibayarkan saat pelunasan."
+      ],
+      "terms": [
+        "Tour SIC (Seat in Coach), yaitu tour gabungan, minimal 2 orang. Peserta berangkat dan check in mandiri, lalu bertemu tim Konsorsium atau local guide di Bandara Don Mueang atau Suvarnabhumi, Bangkok.",
+        "Nama yang didaftarkan harus sesuai paspor. Paspor wajib berlaku minimal 8 bulan saat berangkat, dan peserta wajib mengirim paspor serta sertifikat vaksin booster.",
+        "Makanan sesuai program (tanpa babi dan lard). Wajib mengunjungi dan masuk toko program pemerintah.",
+        "Tiket pesawat pulang pergi dikirim 20 hari sebelum keberangkatan. Kontak local guide melalui WhatsApp H-2, dan itinerary final dikirim 2 hari sebelum keberangkatan.",
+        "Peserta harus sehat jasmani dan rohani.",
+        "Petugas imigrasi berhak menolak atau tidak mengizinkan peserta melakukan perjalanan. Seluruh biaya akibat penolakan menjadi tanggung jawab peserta.",
+        "Konsorsium tidak bertanggung jawab atas transportasi penghubung dari dan ke bandara. Untuk transportasi dari atau ke Jakarta, disarankan membeli tiket yang bisa refund penuh atau dipindah tanggal.",
+        "Pembatalan atau pergantian peserta tidak diperkenankan. Jika peserta batal sebelum 30 hari keberangkatan, DP hangus. Jika sudah masuk 30 hari sebelum keberangkatan, wajib pelunasan.",
+        "Seluruh pembayaran, baik DP maupun pelunasan, tidak dapat dikembalikan dengan alasan apa pun, termasuk meninggal dunia dan kecelakaan medis.",
+        "Dalam keadaan force majeure (cuaca, bencana alam, kerusuhan, keterlambatan atau pembatalan maskapai, kehilangan koper, dan lainnya), susunan dan jadwal perjalanan dapat berubah tanpa pemberitahuan. Biaya layanan yang tidak terpakai tidak dikembalikan.",
+        "Harga tidak berlaku untuk periode high season. Itinerary dapat berubah tanpa pemberitahuan terlebih dahulu.",
+        "Alur pendaftaran: pilih periode keberangkatan, pilih bandara kedatangan di Bangkok, kirim paspor dan sertifikat vaksin booster, terima invoice, bayar DP atau pelunasan, terima tiket pesawat, hubungi local guide, lalu terima itinerary final.",
+        "Dengan membayar DP atau pelunasan, peserta dianggap sudah membaca dan menyetujui seluruh syarat dan ketentuan."
+      ]
     }
   ],
   "hidden": [],
