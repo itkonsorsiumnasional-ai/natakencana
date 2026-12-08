@@ -1089,7 +1089,7 @@ window.ADMIN_DATA = {
     {
       "slug": "09-hari-china-changsha-chongqing-fenghuang-zhangjiajie-by-ma",
       "name": "09 HARI CHINA CHANGSHA - CHONGQING - FENGHUANG - ZHANGJIAJIE BY MALAYSIA AIRLINES",
-      "dest": "Changsha - Fenghuang - Chongqing - Zhangjiajie, China",
+      "dest": "China",
       "type": "International Tour",
       "days": 9,
       "nights": 8,
