@@ -1094,14 +1094,19 @@ window.ADMIN_DATA = {
       "days": 9,
       "nights": 8,
       "color": "#3d0a4a,#7a0f78",
-      "price": 10490000,
+      "price": 9990000,
       "tag": "",
-      "image": "img/09-hari-china-changsha-chongqi-mxegr4x7.jpg",
+      "image": "img/09-hari-china-changsha-chongqi-mxeguwyh.jpg",
       "items": [
         "Changsha - Fenghuang - Chongqing - Zhangjiajie, China",
         "9 hari 8 malam"
       ],
+      "flags": [
+        "cn"
+      ],
       "departures": [
+        "2027-02-16",
+        "2027-02-19",
         "2027-03-27",
         "2027-04-18",
         "2027-04-20",
