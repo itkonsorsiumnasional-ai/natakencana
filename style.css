@@ -195,3 +195,9 @@
     .soc-float{right:22px;bottom:84px;gap:9px}
     .soc{width:44px;height:44px}
   }
+
+
+  /* ===== Kota keberangkatan di kartu paket ===== */
+  .origin{display:inline-block;align-self:flex-start;font-size:.82rem;font-weight:800;border-radius:999px;padding:3px 12px}
+  .origin.all{background:#e6f6ec;color:#17794a}
+  .origin.jkt{background:var(--red-soft);color:var(--navy-900)}
