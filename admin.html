@@ -216,9 +216,10 @@ ol li,ul li{margin:4px 0}
     <section data-p="gh" hidden>
       <div class="panel">
         <h2>Sambung ke GitHub</h2>
-        <p class="h">Repo: <b id="repoTxt"></b>. Token hanya disimpan di memori halaman ini dan hilang saat panel dikunci atau ditutup.</p>
+        <p class="h">Repo: <b id="repoTxt"></b>. Secara bawaan token hanya disimpan di memori halaman dan hilang saat panel dikunci atau ditutup, kecuali Anda mencentang "Ingat token".</p>
         <label for="token">Token GitHub (fine-grained, izin Contents: Read and write)</label>
         <input type="password" id="token" placeholder="github_pat_…" autocomplete="off">
+        <label style="display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-weight:400;cursor:pointer"><input type="checkbox" id="remTok" style="width:auto;margin-top:3px"><span>Ingat token di browser ini (hanya untuk perangkat pribadi). Token tetap tersimpan walau panel terkunci atau ditutup. Hilangkan centang untuk menghapusnya.</span></label>
         <div class="row" style="margin-top:10px">
           <button class="btn" id="pull">Tes &amp; tarik data dari GitHub</button>
           <button class="btn ok" id="pub2">Publish ke website</button>
@@ -982,13 +983,25 @@ const API = "https://api.github.com/repos/" + GH.owner + "/" + GH.repo + "/conte
 const hdr = () => ({ Authorization: "Bearer " + token, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" });
 const b64enc = s => { const b = new TextEncoder().encode(s); let x = ""; for (let i = 0; i < b.length; i += 8192) x += String.fromCharCode.apply(null, b.subarray(i, i + 8192)); return btoa(x); };
 const b64dec = s => { const x = atob(s.replace(/\s/g, "")); return new TextDecoder().decode(Uint8Array.from(x, c => c.charCodeAt(0))); };
-function needToken() { token = $("token").value.trim(); if (!token) { tab("gh"); toast("Isi token GitHub dulu", true); $("token").focus(); return false; } return true; }
+const TK = "ntk_admin_tok";
+const tokGet = () => { try { return localStorage.getItem(TK) || ""; } catch (e) { return ""; } };
+const tokSet = v => { try { if (v) localStorage.setItem(TK, v); else localStorage.removeItem(TK); } catch (e) {} };
+function needToken() {
+  token = $("token").value.trim();
+  if (!token) { tab("gh"); toast("Isi token GitHub dulu", true); $("token").focus(); return false; }
+  if ($("remTok").checked) tokSet(token);
+  return true;
+}
+$("remTok").addEventListener("change", () => {
+  if (!$("remTok").checked) { tokSet(""); toast("Token tersimpan dihapus dari browser ini"); }
+  else if ($("token").value.trim()) { tokSet($("token").value.trim()); toast("Token akan diingat di browser ini"); }
+});
 async function pull(silent) {
   if (!needToken()) return;
   try {
     const r = await fetch(API + "?ref=" + encodeURIComponent(GH.branch), { headers: hdr(), cache: "no-store" });
     if (r.status === 404) { sha = null; toast("admin-data.js belum ada di GitHub. Akan dibuat saat Publish."); return; }
-    if (r.status === 401 || r.status === 403) { toast("Token ditolak (cek izin Contents dan repo)", true); return; }
+    if (r.status === 401 || r.status === 403) { if (r.status === 401) { tokSet(""); $("token").value = ""; $("remTok").checked = false; } toast("Token ditolak atau kedaluwarsa (cek izin Contents dan repo, atau buat token baru)", true); return; }
     if (!r.ok) { toast("GitHub error " + r.status, true); return; }
     const j = await r.json(); sha = j.sha;
     if (j.encoding !== "base64" || !j.content) { toast("File terlalu besar untuk ditarik lewat API", true); return; }
@@ -1064,6 +1077,7 @@ function openApp() {
   $("lock").hidden = true; $("app").hidden = false;
   data = norm(null); saved = ser(); hist = [];
   tab("pkg"); refresh(); resetIdle();
+  const st = tokGet(); if (st) { $("token").value = st; $("remTok").checked = true; }
   fetch("admin-data.js", { cache: "no-store" }).then(r => r.ok ? r.text() : null).then(t => {
     if (t && data && !hist.length) { data = norm(parseAdminData(t)); saved = ser(); refresh(); }
   }).catch(() => {});
