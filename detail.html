@@ -21,6 +21,7 @@
   .d-price strong{font-family:'Baloo 2',sans-serif;font-size:2rem;color:var(--blue-700)}
   .d-meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
   .d-meta span{background:var(--red-soft);color:var(--navy-900);font-weight:700;border-radius:999px;padding:4px 14px;font-size:.9rem}
+  .d-meta span.o-all{background:#e6f6ec;color:#17794a}
   .d-two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
   .d-two h3{margin:0 0 8px;color:var(--navy-900)}
   ul.ok,ul.no,ul.plain{list-style:none;padding:0;margin:0}
@@ -132,6 +133,7 @@
     const byMonth = {};
     deps.forEach(x => { const k = x.date.toLocaleDateString("id-ID", { month: "long", year: "numeric" }); (byMonth[k] = byMonth[k] || []).push(x); });
     const hasPeak = deps.some(x => x.peak);
+    const og = originInfo(p);
     const routeTxt = p.dest.split(" ").join(", ");
     let schedHtml = "";
     if (deps.length) {
@@ -145,8 +147,8 @@
           const m2 = `Halo Natakencana, saya ingin daftar paket ${p.name} untuk keberangkatan ${full}${x.peak ? " (high season)" : ""}. Apakah masih tersedia?`;
           return `<a class="d-date${x.peak ? " peak" : ""}" href="${wa(m2)}" target="_blank" rel="noopener" title="Tanya ketersediaan ${full}">${rangeTxt(x.date)}</a>`;
         }).join("")}</div></details>`).join("")}
-        <p class="d-hint">Klik tanggal untuk tanya ketersediaan kursi lewat WhatsApp. Jadwal dan harga dapat berubah.</p>
-        <a class="d-cta" href="${wa(kotaMsg)}" target="_blank" rel="noopener">✈️ Bisa berangkat dari kota lainnya</a>
+        <p class="d-hint">Klik tanggal untuk tanya ketersediaan kursi lewat WhatsApp. Jadwal dan harga dapat berubah.${p.origin === "jakarta" ? " Keberangkatan hanya dari Jakarta." : ""}</p>
+        ${p.origin === "jakarta" ? "" : `<a class="d-cta" href="${wa(kotaMsg)}" target="_blank" rel="noopener">✈️ Bisa berangkat dari kota lainnya</a>`}
       </div>`;
     } else if (p.daily) {
       const today = isoOf(new Date());
@@ -193,7 +195,7 @@
         <aside class="d-side">
           <div class="d-box">
             <div class="d-price">${priceHtml}</div>
-            <div class="d-meta"><span>${p.days} hari ${p.nights} malam</span><span>${p.type === "Thailand" ? "1 Negara" : p.type}</span></div>
+            <div class="d-meta"><span>${p.days} hari ${p.nights} malam</span><span>${p.type === "Thailand" ? "1 Negara" : p.type}</span>${og ? `<span class="o-${og.cls}">${og.text}</span>` : ""}</div>
             <p style="color:var(--muted);margin:0">Harga dan jadwal bisa berubah mengikuti musim. Konfirmasi dulu lewat WhatsApp ya.</p>
             <a class="btn btn-wa" href="${wa(msg)}" target="_blank" rel="noopener">Pesan lewat WhatsApp</a>
             <a class="btn btn-outline" href="/paket">Lihat paket lain</a>
