@@ -1101,6 +1101,7 @@ window.ADMIN_DATA = {
         "Changsha - Fenghuang - Chongqing - Zhangjiajie, China",
         "9 hari 8 malam"
       ],
+      "origin": "jakarta",
       "departures": [
         "2027-02-16",
         "2027-02-19",
