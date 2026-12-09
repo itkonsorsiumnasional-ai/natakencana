@@ -351,6 +351,7 @@ function cleanPackage(p) {
   const fl = Array.isArray(p.flags) ? p.flags.filter(c => typeof c === "string" && /^[a-z]{2}$/.test(c)).slice(0, 6) : [];
   if (fl.length) q.flags = fl;
   if (p.featured) q.featured = true;
+  if (p.origin === "jakarta" || p.origin === "all") q.origin = p.origin;
   const sc = list(p.schedule, 20, 300); if (sc.length) q.schedule = sc;
   if (Array.isArray(p.departures)) {
     const dep = p.departures.filter(x => typeof x === "string" && /^\d{4}-\d{2}-\d{2}\*?$/.test(x) && _isoOk(x.replace("*", ""))).slice(0, 400);
@@ -435,6 +436,7 @@ document.addEventListener("error", e => {
 }, true);
 
 /* ---------- daftar paket ---------- */
+const ORIGIN_TXT = { jakarta: "✈ Hanya dari Jakarta", all: "✈ Bisa dari kota lain" };
 const STATUS = { builtin: ["", "BAWAAN"], changed: ["mod", "DIUBAH"], new: ["new", "BARU"], hidden: ["hd", "DISEMBUNYIKAN"] };
 function renderGrid() {
   const q = $("q").value.trim().toLowerCase(), list = allPackages();
@@ -449,6 +451,7 @@ function renderGrid() {
         <h3>${esc(p.name)}</h3>
         <div class="m">${esc(p.dest)} · ${esc(p.days)}H${esc(p.nights)}M · ${esc(p.type)}</div>
         <div class="m">${esc(dates)} · ${esc(x.slug)}</div>
+        <div class="m">${esc(ORIGIN_TXT[p.origin] || "✈ Kota keberangkatan belum diatur")}</div>
         <div class="pr">${rp(p.price)}</div></div>
       <div class="ft">${x.status === "hidden"
         ? `<button class="btn ghost sm" data-act="show" data-slug="${esc(x.slug)}">Tampilkan lagi</button>`
@@ -541,6 +544,12 @@ function viewForm() {
     </div>
 
     <div class="panel"><h2>2. Jadwal keberangkatan</h2>
+      <label>Kota keberangkatan</label>
+      <div class="seg">
+        <label><input type="radio" name="fOrigin" value="all"${p.origin !== "jakarta" ? " checked" : ""}> Bisa berangkat dari kota lain</label>
+        <label><input type="radio" name="fOrigin" value="jakarta"${p.origin === "jakarta" ? " checked" : ""}> Hanya dari Jakarta</label>
+      </div>
+      <p class="hint">Tampil di kartu paket dan halaman detail. Pilihan "Hanya dari Jakarta" menyembunyikan tombol "Bisa berangkat dari kota lainnya" di website.</p>
       <div class="seg">
         <label><input type="radio" name="fMode" value="dates"${e.mode === "dates" ? " checked" : ""}> Tanggal tertentu</label>
         <label><input type="radio" name="fMode" value="daily"${e.mode === "daily" ? " checked" : ""}> Berangkat setiap hari</label>
@@ -548,7 +557,7 @@ function viewForm() {
       </div>
       <div id="modeBody"></div>
       <label for="fSched">Keterangan jadwal <small>(opsional, satu poin per baris)</small></label>
-      <textarea id="fSched" placeholder="Start keberangkatan Jakarta">${esc((p.schedule || []).join("\n"))}</textarea>
+      <textarea id="fSched" placeholder="Keberangkatan mingguan, umumnya setiap Rabu">${esc((p.schedule || []).join("\n"))}</textarea>
     </div>
 
     <div class="panel"><h2>3. Itinerary</h2>
@@ -677,6 +686,7 @@ function saveForm() {
   const flags = v("fFlags").toLowerCase().split(/[\s,]+/).filter(f => /^[a-z]{2}$/.test(f));
   if (flags.length) pkg.flags = flags;
   if ($("fFeat").checked) pkg.featured = true;
+  const og = document.querySelector('input[name="fOrigin"]:checked'); pkg.origin = og && og.value === "jakarta" ? "jakarta" : "all";
   let newImg = null;
   if (e.img) { const path = "img/" + slug.slice(0, 30).replace(/-+$/, "") + "-" + Date.now().toString(36) + ".jpg"; newImg = path; pkg.image = path; }
   const sched = lines($("fSched").value); if (sched.length) pkg.schedule = sched;
@@ -759,6 +769,8 @@ function normPkg(raw, i) {
   if (!im) warns.push("Tanpa gambar. Bisa ditambahkan lewat tombol Ubah.");
   const fl = pick(raw, ["flags", "bendera"]); if (Array.isArray(fl) && fl.length) pkg.flags = fl;
   if (pick(raw, ["featured", "unggulan"])) pkg.featured = true;
+  const og0 = String(pick(raw, ["origin", "kota", "asal"]) || "").toLowerCase();
+  if (og0) pkg.origin = /jakarta/.test(og0) && !/(semua|lain|all)/.test(og0) ? "jakarta" : "all";
   const sched = asList(pick(raw, ["schedule", "jadwal"])); if (sched.length) pkg.schedule = sched;
 
   const depRaw = pick(raw, ["departures", "keberangkatan", "tanggal"]);
