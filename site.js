@@ -222,7 +222,7 @@ const SCH_STD = {
    slug : nama unik untuk alamat detail (huruf kecil, pakai strip)
    ============================================================ */
 const BUILTIN_PACKAGES = [
-  { slug:"3-negara-7d6n", name:"Explore 3 Negara Asia 7D6N", dest:"Malaysia Singapore Thailand", type:"3 Negara", days:7, nights:6, flags:["my","sg","th"], color:"#4a0e5c,#a62aa3", price:null, tag:"", image:"",
+  { slug:"3-negara-7d6n", origin:"all", name:"Explore 3 Negara Asia 7D6N", dest:"Malaysia Singapore Thailand", type:"3 Negara", days:7, nights:6, flags:["my","sg","th"], color:"#4a0e5c,#a62aa3", price:null, tag:"", image:"",
     items:["Malaysia, Singapore, Thailand (Hatyai)","Jadwal Okt 2026 sampai Des 2027","Bisa berangkat dari seluruh kota di Indonesia"],
     schedule:["Keberangkatan mingguan, umumnya setiap Rabu. Di periode high season ada tambahan tanggal","Periode Okt 2026 sampai Des 2027","Bisa berangkat dari seluruh kota/airport di Indonesia","Meeting point: Bandara KLIA, Kuala Lumpur"],
     departures: sched(SCH_7D6N),
@@ -233,7 +233,7 @@ const BUILTIN_PACKAGES = [
     costs: ["Besaran DP dikonfirmasi lewat WhatsApp", "Single supplement: Rp 1.950.000 (low season) / Rp 2.750.000 (peak season)"].concat(PAY_NTK),
     terms: TERMS_MY },
 
-  { slug:"3-negara-bangkok-pattaya-8d7n", name:"Tour 3 Negara Asia 8D7N Bangkok Pattaya", dest:"Malaysia Singapore Thailand", type:"3 Negara", days:8, nights:7, flags:["my","sg","th"], color:"#7a0f78,#f5b21b", price:null, tag:"", image:"",
+  { slug:"3-negara-bangkok-pattaya-8d7n", origin:"all", name:"Tour 3 Negara Asia 8D7N Bangkok Pattaya", dest:"Malaysia Singapore Thailand", type:"3 Negara", days:8, nights:7, flags:["my","sg","th"], color:"#7a0f78,#f5b21b", price:null, tag:"", image:"",
     items:["Malaysia, Singapore, Bangkok, Pattaya","Jadwal Okt 2026 sampai Des 2027","Itinerari 8 hari lengkap"],
     schedule:["Keberangkatan mingguan, umumnya setiap Rabu. Di periode high season ada tambahan tanggal","Periode Okt 2026 sampai Des 2027","Bisa berangkat dari kota lainnya","Meeting point: Bandara KLIA (Kuala Lumpur) dan Bandara BKK (Bangkok)"],
     departures: sched(SCH_STD),
@@ -244,7 +244,7 @@ const BUILTIN_PACKAGES = [
     costs: ["Single supplement: Rp 3.000.000 (low season) / Rp 4.000.000 (peak season)", "Besaran DP dikonfirmasi lewat WhatsApp"].concat(PAY_NTK),
     terms: TERMS_8D },
 
-  { slug:"2-negara-4d3n", name:"Tour 2 Negara Malaysia Singapore 4D3N", dest:"Malaysia Singapore", type:"2 Negara", days:4, nights:3, flags:["my","sg"], color:"#3d0a4a,#8e2a8c", price:null, tag:"", image:"",
+  { slug:"2-negara-4d3n", origin:"all", name:"Tour 2 Negara Malaysia Singapore 4D3N", dest:"Malaysia Singapore", type:"2 Negara", days:4, nights:3, flags:["my","sg"], color:"#3d0a4a,#8e2a8c", price:null, tag:"", image:"",
     items:["Malaysia dan Singapore","Jadwal Okt 2026 sampai Des 2027","Cocok untuk liburan singkat"],
     schedule:["Keberangkatan mingguan, umumnya setiap Rabu. Di periode high season ada tambahan tanggal","Periode Okt 2026 sampai Des 2027","Bisa berangkat dari seluruh kota/airport di Indonesia","Meeting point: Bandara KLIA, Kuala Lumpur"],
     departures: sched(SCH_STD),
@@ -255,7 +255,7 @@ const BUILTIN_PACKAGES = [
     costs: ["Single supplement: Rp 1.450.000 (low season) / Rp 2.200.000 (peak season)", "Besaran DP dikonfirmasi lewat WhatsApp"].concat(PAY_NTK),
     terms: TERMS_MY },
 
-  { slug:"2-negara-5d4n", name:"Tour 2 Negara Malaysia Singapore 5D4N", dest:"Malaysia Singapore", type:"2 Negara", days:5, nights:4, flags:["my","sg"], color:"#8e2a8c,#d067cc", price:null, tag:"", image:"",
+  { slug:"2-negara-5d4n", origin:"all", name:"Tour 2 Negara Malaysia Singapore 5D4N", dest:"Malaysia Singapore", type:"2 Negara", days:5, nights:4, flags:["my","sg"], color:"#8e2a8c,#d067cc", price:null, tag:"", image:"",
     items:["Malaysia dan Singapore","Waktu lebih longgar di tiap kota","Jadwal Okt 2026 sampai Des 2027"],
     schedule:["Keberangkatan mingguan, umumnya setiap Rabu. Di periode high season ada tambahan tanggal","Periode Okt 2026 sampai Des 2027","Bisa berangkat dari kota lainnya","Meeting point: Bandara KLIA, Kuala Lumpur"],
     departures: sched(SCH_STD),
@@ -314,6 +314,7 @@ function cleanAdminPackage(p){
   const fl = Array.isArray(p.flags) ? p.flags.filter(c => typeof c === "string" && /^[a-z]{2}$/.test(c)).slice(0, 6) : [];
   if (fl.length) q.flags = fl;
   if (p.featured) q.featured = true;
+  if (p.origin === "jakarta" || p.origin === "all") q.origin = p.origin;   // kota keberangkatan
   const sc = list(p.schedule, 20, 300); if (sc.length) q.schedule = sc;
   if (Array.isArray(p.departures)) {
     const dep = p.departures.filter(x => typeof x === "string" && /^\d{4}-\d{2}-\d{2}\*?$/.test(x) && _aIsoOk(x.replace("*", ""))).slice(0, 400);
@@ -349,6 +350,10 @@ const wa = msg => `https://wa.me/${SITE.waNumber}?text=${encodeURIComponent(msg)
 const rupiah = n => "Rp " + n.toLocaleString("id-ID");
 const findPackage = slug => PACKAGES.find(p => p.slug === slug);
 
+// Kota keberangkatan paket: origin "jakarta" = hanya dari Jakarta, "all" = bisa dari kota lain, kosong = tidak ditampilkan
+const originInfo = p => p.origin === "jakarta" ? { cls: "jkt", text: "✈️ Berangkat dari Jakarta saja" }
+  : p.origin === "all" ? { cls: "all", text: "✈️ Bisa berangkat dari kota lain" } : null;
+
 const NAV = [
   ["home",        "/",        "Beranda"],
   ["paket",       "/paket",        "Paket Wisata"],
@@ -360,6 +365,7 @@ const NAV = [
 function packageCard(p){
   const msg = `Halo Natakencana, saya tertarik paket ${p.name} (${p.days} hari ${p.nights} malam). Boleh minta jadwal dan harga terbaru?`;
   const detail = `/detail?p=${p.slug}`;
+  const og = originInfo(p);
   const price = p.price
     ? `<small>Mulai dari</small><strong>${rupiah(p.price)}</strong>/orang`
     : `<small>Harga</small><strong>Hubungi kami</strong>`;
@@ -379,6 +385,7 @@ function packageCard(p){
       <div class="card-body">
         <h3><a href="${detail}" style="color:inherit;text-decoration:none">${p.name}</a></h3>
         <div class="meta"><span>${p.days} hari ${p.nights} malam</span><span>${p.type === "Thailand" ? "1 Negara" : p.type}</span></div>
+        ${og ? `<span class="origin ${og.cls}">${og.text}</span>` : ""}
         <ul>${p.items.map(i => `<li>${i}</li>`).join("")}</ul>
         <div class="price">${price}</div>
         <a class="btn btn-outline" href="${detail}" style="margin-bottom:10px">Lihat detail paket</a>
