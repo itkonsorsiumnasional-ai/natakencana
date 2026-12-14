@@ -12,7 +12,7 @@ const SITE = {
   email: "info.natakencanaofficial@gmail.com",                           // isi jika ada, kosong = tidak ditampilkan
   instagram: "natakencana_official",                       // isi username tanpa @, kosong = tidak ditampilkan
   tiktok: "natakencana_official",                          // isi username tanpa @, kosong = tidak ditampilkan
-  facebook: "natakencana",
+  facebook: "nata kencana",
   threads: "natakencana_official",                       // username Threads (biasanya sama dengan Instagram), kosong = tidak ditampilkan
   website: "www.natakencana.com",                         // contoh: "www.natakencana.com", kosong = tidak ditampilkan
   address: "",                         // isi alamat kantor, kosong = tidak ditampilkan
